@@ -16,7 +16,7 @@ import com.example.springapp.repository.UserRepository;
 
 @RestController
 @RequestMapping("/api/auth")
-@CrossOrigin(origins = "http://localhost:5173", allowCredentials = "true")
+@CrossOrigin(origins = "https://florist-application-aogl.vercel.app/", allowCredentials = "true")
 public class AuthController {
 
     @Autowired
