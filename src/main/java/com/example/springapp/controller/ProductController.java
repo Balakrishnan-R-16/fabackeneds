@@ -24,7 +24,7 @@ import jakarta.validation.Valid;
 
 @RestController
 @RequestMapping("/api/products")
-@CrossOrigin(origins = "https://florist-application-aogl.vercel.app/", allowCredentials = "true")
+@CrossOrigin(origins = "https://florist-application-aogl.vercel.app", allowCredentials = "true")
 public class ProductController {
 
     @Autowired

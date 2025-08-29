@@ -23,7 +23,7 @@ import com.example.springapp.service.FloristService;
 import jakarta.validation.Valid;
 
 @RestController
-@CrossOrigin(origins = "https://florist-application-aogl.vercel.app/", allowCredentials = "true")
+@CrossOrigin(origins = "https://florist-application-aogl.vercel.app", allowCredentials = "true")
 @RequestMapping("/api")
 public class FloristController {
     
